@@ -11,3 +11,8 @@ dist/
 
 # Test coverage
 coverage/
+
+# OpenSpec generated site artifacts (published via E:\openspec-all)
+*-index.html
+plans/
+openspecs/**/*.html
